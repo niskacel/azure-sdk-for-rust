@@ -1509,7 +1509,7 @@ impl Default for BlobContainerClientOptions {
     fn default() -> Self {
         Self {
             client_options: ClientOptions::default(),
-            version: String::from("2025-11-05"),
+            version: azure_core::azurestack::apply_azurestack_api_version(String::from("2025-11-05")),
         }
     }
 }

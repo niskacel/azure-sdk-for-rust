@@ -4,6 +4,8 @@
 
 ### Features Added
 
+- Added Azure Stack support through `azurestack::apply_azurestack_api_version()` function that automatically uses appropriate API versions when `AZURE_CLOUD=AzureStack` environment variable is set.
+
 ### Breaking Changes
 
 - Moved deserializers and serializers for optional base64-encoded bytes to `base64::option` module. `base64` module now deserializes or serializes non-optional fields congruent with the `time` module.
